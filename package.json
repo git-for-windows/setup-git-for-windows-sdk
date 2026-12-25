@@ -48,7 +48,7 @@
     "eslint-plugin-anti-trojan-source": "^1.1.8",
     "eslint-plugin-github": "^6.1.2",
     "eslint-plugin-prettier": "^5.5.7",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "js-yaml": "^5.6.1",
     "prettier": "3.10.3",
     "typescript": "^5.9.3",
